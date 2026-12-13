@@ -1,11 +1,17 @@
-html{
-    display: flex;
+body{
+    margin: 0;
 }
 
-.topHead{
-    border: 2px solid black;
-    padding: 25px;
+.topHead {
+    border-bottom: 2px solid black;
+    padding: 5px;
+    width: 100%;
+    height: 50px;
     background-color: gray;
+    box-sizing: border-box;
+    display: flex;
+    align-items: center;
+    justify-content: center;
 }
 
 #btnMain, #btnHUD{
@@ -20,4 +26,11 @@ html{
 
 #btnHUD{
     width: 50px;
+}
+
+.mainContent {
+    margin: 10px;
+    height: 200px;
+    box-sizing: border-box;
+    background-color: brown;
 }
