@@ -1,0 +1,29 @@
+textarea {
+    resize: none;
+    height: 20px;
+    line-height: 20px;
+    padding-right: 2px;
+    width: 250px;
+    text-wrap-mode: nowrap;
+    margin: 0px;
+}
+
+#teamsList, #teamsName {
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    margin-left: 10px;
+}
+
+#teamsName > div {
+    display: flex;
+    flex-direction: column;
+}
+
+#teamsList{
+    margin-top: 20px;
+}
+
+#teamsList > div> textarea{
+    height: 200px;
+}

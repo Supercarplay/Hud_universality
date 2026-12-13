@@ -1,22 +1,16 @@
+/*Основные настройки*/
 body{
     margin: 0;
+    background-color: rgb(90, 90, 90);
 }
 
-.topHead {
-    border-bottom: 2px solid black;
-    padding: 5px;
-    width: 100%;
-    height: 50px;
-    background-color: gray;
-    box-sizing: border-box;
-    display: flex;
-    align-items: center;
-    justify-content: center;
+h1, h2,h3,h4, h5, h6{
+    margin: 0px;
+    margin-bottom: 5px;
 }
 
-#btnMain, #btnHUD{
-    width: 150px;
-    height: 40px;
+.btn{
+    margin: 10px;
     padding: 0;
     display: inline-flex;
     align-items: center;
@@ -24,13 +18,57 @@ body{
     font-weight: 700;
 }
 
+/*ШАПКА*/
+#topHead {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    border-bottom: 5px solid black;
+    width: 100%;
+    height: 60px;
+    background-color: gray;
+    box-sizing: border-box;
+    z-index: 2;
+}
+
+#btnMain, #btnHUD{
+    width: 150px;
+    height: 40px;
+}
+
 #btnHUD{
     width: 50px;
 }
 
-.mainContent {
-    margin: 10px;
-    height: 200px;
+/*ОСНОВНОЙ КОНТЕКСТ*/
+#mainContent {
+    margin: 20px;
+    margin-top: 0px;
+    height: auto;
     box-sizing: border-box;
+    background-color: rgb(90, 90, 90);
+    color: whitesmoke;
+    position: relative;
+    z-index: 0;
+    
+    padding-top: 20px;
+}
+
+.context{
+    margin-left: 50px;
+    margin-right: 50px;
+}
+
+.context > h2{
+    margin-left: 10px;
+}
+
+.spanLine {
+    display: block;
+    width: 100%;
+    height: 5px;
     background-color: brown;
+    border-radius: 25px;
+    margin: 10px 0;
 }

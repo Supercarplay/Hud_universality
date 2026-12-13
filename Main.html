@@ -1,17 +1,50 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ru">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="CSS/style.css">
+    <link rel="stylesheet" href="CSS/TeamContent.css">
     <title>Универсальный HUD</title>
 </head>
 <body>
-    <section class="topHead">
-        <button id="btnMain">Главное меню</button>
-        <button id="btnHUD">HUD</button>
+    <section id="topHead">
+        <button name="btnMain" class="btn" id="btnMain">Главное меню</button>
+        <button name="btnHUD" class="btn" id="btnHUD">HUD</button>
     </section>
-    <section class="mainContent">
+    <section id="mainContent">     
+        <div class="context" id="Teams">
+            <h2>Команды</h2>
+            <span class="spanLine"></span>
+            <div id="teamsName">
+                <div>
+                    <h4>Название команды 1</h4>
+                    <textarea name="NameTeams1" id="textAreaTeams1">Команда1</textarea>
+                </div>
+                <div>
+                    <h4>Название команды 2</h4>
+                    <textarea name="NameTeams2" id="textAreaTeams2">Команда2</textarea>
+                </div>
+            </div>
+            <div id="teamsList">
+                <div>
+                    <h4>Состав команды 1</h4>
+                    <h5>SteamID64    имя_игрока</h5>
+                    <textarea name="NameList1" id="textAreaList1">76561198274416628 Mityao</textarea>
+                </div>
+                <div>
+                    <h4>Cостав команды 2</h4>
+                    <h5>SteamID64    имя_игрока</h5>
+                    <textarea name="NameList2" id="textAreaList2">76561198274416628 Mityao</textarea>
+                </div>
+            </div>
+        </div>
+
+        <div class="context" id="Settings">
+            <h2>Настройки</h2>
+            <span class="spanLine"></span>
+            
+        </div>
     </section>
 </body>
 </html>
