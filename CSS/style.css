@@ -1,0 +1,23 @@
+html{
+    display: flex;
+}
+
+.topHead{
+    border: 2px solid black;
+    padding: 25px;
+    background-color: gray;
+}
+
+#btnMain, #btnHUD{
+    width: 150px;
+    height: 40px;
+    padding: 0;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+}
+
+#btnHUD{
+    width: 50px;
+}
