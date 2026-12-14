@@ -19,23 +19,23 @@
             <div id="teamsName">
                 <div>
                     <h4>Название команды 1</h4>
-                    <textarea name="NameTeams1" id="textAreaTeams1">Команда1</textarea>
+                    <input type="text" name="TeamName1" id="TeamName1" placeholder="Команда1">
                 </div>
                 <div>
                     <h4>Название команды 2</h4>
-                    <textarea name="NameTeams2" id="textAreaTeams2">Команда2</textarea>
+                    <input type="text" name="TeamName2" id="TeamName2" placeholder="Команда2">
                 </div>
             </div>
             <div id="teamsList">
                 <div>
                     <h4>Состав команды 1</h4>
-                    <h5>SteamID64    имя_игрока</h5>
-                    <textarea name="NameList1" id="textAreaList1">76561198274416628 Mityao</textarea>
+                    <h5>Идентификатор    имя_игрока</h5>
+                    <textarea name="NameList1" id="textAreaList1" placeholder="76561198274416628 Mityao"></textarea>
                 </div>
                 <div>
                     <h4>Cостав команды 2</h4>
-                    <h5>SteamID64    имя_игрока</h5>
-                    <textarea name="NameList2" id="textAreaList2">76561198274416628 Mityao</textarea>
+                    <h5>Идентификатор    имя_игрока</h5>
+                    <textarea name="NameList2" id="textAreaList2" placeholder="76561198274416628 Mityao"></textarea>
                 </div>
             </div>
         </div>
@@ -43,7 +43,82 @@
         <div class="context" id="Settings">
             <h2>Настройки</h2>
             <span class="spanLine"></span>
-            
+            <div id="GlobalSettings">
+                <div class="score-control">
+                    <label for="scoreTeam1">Счёт команды 1</label>
+
+                    <div class="score-control__row">
+                        <button
+                            type="button"
+                            data-team="team1"
+                            data-score-change="-1"
+                            aria-label="Уменьшить счёт команды 1"
+                        >−</button>
+
+                        <input
+                            type="number"
+                            id="scoreTeam1"
+                            name="scoreTeam1"
+                            data-team="team1"
+                            data-score-input
+                            min="0"
+                            step="1"
+                            value="0"
+                        >
+
+                        <button
+                            type="button"
+                            data-team="team1"
+                            data-score-change="1"
+                            aria-label="Увеличить счёт команды 1"
+                        >+</button>
+                    </div>
+                </div>
+
+                <div class="score-control">
+                    <label for="scoreTeam2">Счёт команды 2</label>
+
+                    <div class="score-control__row">
+                        <button
+                            type="button"
+                            data-team="team2"
+                            data-score-change="-1"
+                            aria-label="Уменьшить счёт команды 2"
+                        >−</button>
+
+                        <input
+                            type="number"
+                            id="scoreTeam2"
+                            name="scoreTeam2"
+                            data-team="team2"
+                            data-score-input
+                            min="0"
+                            step="1"
+                            value="0"
+                        >
+
+                        <button
+                            type="button"
+                            data-team="team2"
+                            data-score-change="1"
+                            aria-label="Увеличить счёт команды 2"
+                        >+</button>
+                    </div>
+                </div>
+
+                <div class="score-preview">
+                    <span>Предварительный просмотр:</span>
+
+                    <output data-score-output="team1">0</output>
+                    <span>:</span>
+                    <output data-score-output="team2">0</output>
+                </div>
+            </div>
+            <div id="HUDSettings">
+                <div id="ColorSettings">
+
+                </div>
+            </div>
         </div>
     </section>
 </body>
